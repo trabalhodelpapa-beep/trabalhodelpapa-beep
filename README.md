@@ -18,15 +18,28 @@ Aqui centralizo meus projetos públicos, demos ao vivo e atualizações de desen
 
 ---
 
-### Projetos Interativos em Destaque
+### Todos os projetos
 
-| Projeto | Descrição | Stack | Demo |
+| Projeto | O que é | Situação | Link |
 | :--- | :--- | :--- | :--- |
-| **Horizonte de Eventos** | Simulação interativa de buraco negro em tempo real com lente gravitacional e presets de cor | `WebGL2` `GLSL` `HTML5` | [Abrir Demo](https://trabalhodelpapa-beep.github.io/portifolio/buraco-negro-glsl/) |
-| **Lago de Carpas Zen 3D** | Cenário 3D interativo com shader de água, carpas animadas, troca de clima e resposta ao clique | `Three.js` `GLSL` `JS` | [Abrir Demo](https://trabalhodelpapa-beep.github.io/portifolio/lago-carpas-3d/) |
-| **Brasa & Grão** | Landing page editorial para cafeteria & padaria artesanal com direção de arte e hero fotográfico | `HTML5` `CSS3` `JS` | [Abrir Demo](https://trabalhodelpapa-beep.github.io/portifolio/cafeteria-brasa-grao/) |
-| **Barbearia Prumo** | Site institucional completo com vitrine de serviços, equipe e galeria otimizada em WebP | `HTML5` `CSS3` `WebP` | [Abrir Demo](https://trabalhodelpapa-beep.github.io/portifolio/barbearia-ph/) |
-| **Motion & Vídeos** | Showreel Motion Design (15s), Cinema Aura Serum, Filme Brasa & Grão e Reel Smash Burger | `HyperFrames` `MP4` `Motion` | [Ver Galeria](https://trabalhodelpapa-beep.github.io/portifolio/#videos) |
+| **Deu Green** | SaaS de finanças e investimentos (React, FastAPI, Stripe) | No ar | [deu-green.com](https://deu-green.com) |
+| **Kit Criador com IA** | 30 prompts para criar vídeos | À venda | [Kiwify](https://pay.kiwify.com.br/tRJoUAF) |
+| **Roulette Heroes** | Jogo de roleta e batalhas por turnos | Disponível | [Baixar](https://github.com/trabalhodelpapa-beep/roulette-heroes-download) |
+| **Fin: The Stray Slayer** | Jogo desktop em Godot, 15 formas | Em desenvolvimento | [Gameplay](https://trabalhodelpapa-beep.github.io/portifolio/#motion) |
+| **Spiral Realms** | Autobattler e bullet-heaven (Phaser, TypeScript) | Em desenvolvimento | Privado |
+| **Apolo** | Assistente estilo Jarvis para celular e PC | Em desenvolvimento | Privado |
+| **Escritório de IA** | Time de agentes com quadro, roteador e busca semântica | Em uso | Local |
+| **Estúdio de Mídia** | App desktop de criação de mídia | Em desenvolvimento | Local |
+| **Biblioteca de Mídia e Estúdio ao Vivo** | Catálogo de arquivos e edição em tempo real | Em uso | Local |
+| **ResumoVideosIA** | Extensão Chrome que resume vídeos salvos | Protótipo | Local |
+| **Kit de 50 skills para o Claude** | Skill roteadora com 50 referências | Concluído | Local |
+| **Seu Mano RN** | Canal de devlog, 6 episódios produzidos | Ativo | [Episódios](https://trabalhodelpapa-beep.github.io/portifolio/#canal) |
+| **Motion e filmes de marca** | Showreel, apps, jogos e marcas fictícias | Amostras | [Vídeos](https://trabalhodelpapa-beep.github.io/portifolio/#motion) |
+| **Artes para negócios locais** | Posts e vídeos de conceito | Amostras | [Galeria](https://trabalhodelpapa-beep.github.io/portifolio/#artes) |
+
+### Demos ao vivo
+
+[Horizonte de Eventos](https://trabalhodelpapa-beep.github.io/portifolio/buraco-negro-glsl/) · [Lago de Carpas 3D](https://trabalhodelpapa-beep.github.io/portifolio/lago-carpas-3d/) · [Brasa & Grão](https://trabalhodelpapa-beep.github.io/portifolio/cafeteria-brasa-grao/) · [Barbearia Prumo](https://trabalhodelpapa-beep.github.io/portifolio/barbearia-ph/) · [Galeria de posts](https://trabalhodelpapa-beep.github.io/portifolio/posts/Portfolio_Posts_GaleriaVisual_V1.html)
 
 ---
 
@@ -34,20 +47,11 @@ Aqui centralizo meus projetos públicos, demos ao vivo e atualizações de desen
 
 > Acompanhe a evolução contínua no [CHANGELOG completo](https://github.com/trabalhodelpapa-beep/portifolio/blob/main/CHANGELOG.md).
 
+- **`2026-12-12`**: portfólio completo no ar, com todos os projetos, vídeos e artes.
 - **`2026-12-10`** — **Showreel Motion Design (15s, 1080p 30fps)**: finalização das 5 cenas (*hook*, *craft*, *depth*, *rhythm*, *signature*) com contraste WCAG AA e render em MP4.
 - **`2026-12-09`** — **Horizonte de Eventos (WebGL2 + GLSL)**: verificação visual nos 3 presets de cor e ajustes de interação em tempo real.
 - **`2026-12-08`** — **Lago de Carpas Zen 3D + Brasa & Grão**: integração do shader de água em Three.js e nova fotografia hero 16:9 para a cafeteria.
 - **`2026-12-08`** — **Vídeos Cinema & Reels**: produção de *Cinema Aura Serum* (1080x1920), *Filme Brasa & Grão* (16:9) e *Reel Smash Burger*.
-
----
-
-### Outros Projetos em Desenvolvimento (Privados)
-
-| Projeto | Foco | Status |
-| :--- | :--- | :--- |
-| **Roulette Heroes** | Jogo & sistema de combate/arte | Em desenvolvimento |
-| **Fin: The Stray Slayer** | Jogo 2D/ação & direção de arte | Em desenvolvimento |
-| **Deu Green** | Plataforma web (`React` + `FastAPI`) | Em produção / privado |
 
 ---
 
